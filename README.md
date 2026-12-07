@@ -29,7 +29,7 @@ B.Tech Computer Science Engineering graduate (NCERC Pampady) with hands-on exper
 <tr>
 <td width="50%" valign="top">
 
-### [IntelliHire](https://github.com/Archana-M-11/IntelliHire--Agenti-AI-based-Interiew-Automation)
+### [IntelliHire](https://github.com/Archana-M-11/IntellliHire-Agentic-AI-Based-Interview-Automation)
 Agentic AI interview automation platform with voice-enabled candidate interaction, resume parsing, anti-cheating monitoring, and LLM-based response evaluation.
 
 `Django` `Groq API` `SQLite` `JavaScript`
@@ -60,6 +60,17 @@ Production-grade AI API built with LangChain and LangGraph, featuring security v
 Full-stack procurement system covering purchasing workflows, vendor management, order tracking, PDF invoice generation, and role-based access control.
 
 `React` `Node.js` `Express.js` `Bootstrap`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [TechPulse](https://github.com/Archana-M-11/techPulse)
+An asynchronous AI-powered news aggregator that collects tech news from Hacker News, RSS feeds, and GitHub, removes duplicate articles, and generates context-grounded LLM summaries.
+
+`FastAPI` `React` `PostgreSQL` `APScheduler` `Gemini API`
 
 </td>
 </tr>
